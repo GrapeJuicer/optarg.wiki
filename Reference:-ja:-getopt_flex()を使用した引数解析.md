@@ -1,6 +1,6 @@
 *English version is [here](https://github.com/GrapeJuicer/optarg/wiki/Reference:-en:-Analyze-arguments-with-getopt_flex()).*
 
-こちらは，'getopt_flex()' 関数とそれに関連する要素のリファレンスになります．
+こちらは，`getopt_flex()` 関数とそれに関連する要素のリファレンスになります．
 
 # 概要
 
