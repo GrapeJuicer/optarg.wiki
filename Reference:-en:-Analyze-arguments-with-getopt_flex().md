@@ -74,10 +74,9 @@ The difference between `getopt_flex()` and `getopt_once()` is as follows:
     #define DEFAULT_STYLE (struct docstyle){ .indent = "  ", .separator = " , ", .margin = "        ", .doc_width = 40 }
     ```
 
-
     The relationship between each member and the help message is as follows:
 
-    ![](img/2021-11-28-19-01-58.png)
+    ![2021-11-28-19-01-58](https://user-images.githubusercontent.com/57088986/144119704-1d7c647d-d7d3-45a5-87b6-32f9c4456abc.png)
 
 - `getopt_flex(int argc, char **argv, const struct docoption *docopts, struct optarg *findopts, size_t findopts_size)`
 
@@ -109,7 +108,7 @@ The difference between `getopt_flex()` and `getopt_once()` is as follows:
 
     The relationship betweeb each argument and help message is as follows:
 
-    ![](img/2021-11-28-19-13-38.png)
+    ![2021-11-28-19-13-38](https://user-images.githubusercontent.com/57088986/144119902-5d674ce0-4e6c-45bd-b553-87eb1cf36816.png)
 
     This function has the following features:
 
