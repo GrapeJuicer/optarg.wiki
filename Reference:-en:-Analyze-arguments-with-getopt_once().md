@@ -1,6 +1,6 @@
 日本語版は[こちら](https://github.com/GrapeJuicer/optarg/wiki/Reference:-ja:-getopt_once()%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E5%BC%95%E6%95%B0%E8%A7%A3%E6%9E%90)．
 
-This is reference for 'getopt_once()' function and objects associated with it.
+This is reference for `getopt_once()` function and objects associated with it.
 
 *Note: `getopt_once()` is renamed from `optprocess()`  on Nov. 4, 2021.*
 
