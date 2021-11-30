@@ -1,6 +1,6 @@
 Welcome to the optarg wiki!
 
-日本語版は[こちら]()．
+日本語版は[こちら](https://github.com/GrapeJuicer/optarg/wiki/Home-(ja))．
 
 ## License
 
