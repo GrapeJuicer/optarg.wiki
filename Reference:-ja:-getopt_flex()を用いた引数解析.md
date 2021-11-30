@@ -76,7 +76,7 @@
 
     各メンバと表示されるヘルプの関係は次の通りとなります．
 
-    ![](img/2021-11-28-19-01-58.png)
+    ![2021-11-28-19-01-58](https://user-images.githubusercontent.com/57088986/144119704-1d7c647d-d7d3-45a5-87b6-32f9c4456abc.png)
 
 
 - `getopt_flex(int argc, char **argv, const struct docoption *docopts, struct optarg *findopts, size_t findopts_size)`
@@ -109,7 +109,7 @@
 
     各変数と表示されるヘルプの関係は次の通りです．
 
-    ![](img/2021-11-28-19-13-38.png)
+    ![2021-11-28-19-13-38](https://user-images.githubusercontent.com/57088986/144119902-5d674ce0-4e6c-45bd-b553-87eb1cf36816.png)
 
     本関数には，次の機能があります．
     - オプションの種類によって，概要の位置が自動で調整される
