@@ -1,3 +1,7 @@
 Welcome to the optarg wiki!
 
-**WIP**
+日本語版は[こちら]()．
+
+## Items
+- [Analyze arguments with `getopt_flex()`](https://github.com/GrapeJuicer/optarg/wiki/Reference:-en:-Analyze-arguments-with-getopt_flex()) ( Recommended )
+- [Analyze arguments with `getopt_once()`](https://github.com/GrapeJuicer/optarg/wiki/Reference:-en:-Analyze-arguments-with-getopt_once())
