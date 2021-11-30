@@ -1,6 +1,6 @@
 *English version is [here](https://github.com/GrapeJuicer/optarg/wiki/Reference:-en:-Analyze-arguments-with-getopt_once()).*
 
-こちらは，'getopt_once()' 関数とそれに関連する要素のリファレンスになります．
+こちらは，`getopt_once()` 関数とそれに関連する要素のリファレンスになります．
 
 *注: 2021/11/4に `getopt_once()` 関数は  `optprocess()` から改名されました*
 
