@@ -4,7 +4,7 @@ Welcome to the optarg wiki!
 
 ## What is optarg ?
 
-optarg is a library that analyzes arguments of main function.
+optarg is a C library that analyzes arguments of main function.
 It is easy to detect options.
 
 Note: This library needs `getopt.h` header.
