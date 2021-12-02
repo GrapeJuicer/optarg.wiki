@@ -2,6 +2,12 @@ optarg wiki へようこそ！
 
 English version is [here](https://github.com/GrapeJuicer/optarg/wiki)．
 
+## optarg とは
+
+optarg は `main` 関数の引数を解析するCライブラリです．
+オプションの検出を簡単に行うことができます．
+注: このライブラリは `getopt.h` ヘッダを必要とします．
+
 ## ライセンス
 
 [LICENSE](https://github.com/GrapeJuicer/optarg/blob/main/LICENSE) を参照してください．
