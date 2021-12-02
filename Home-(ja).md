@@ -6,6 +6,7 @@ English version is [here](https://github.com/GrapeJuicer/optarg/wiki)．
 
 optarg は `main` 関数の引数を解析するCライブラリです．
 オプションの検出を簡単に行うことができます．
+
 注: このライブラリは `getopt.h` ヘッダを必要とします．
 
 ## ライセンス
