@@ -2,6 +2,13 @@ Welcome to the optarg wiki!
 
 日本語版は[こちら](https://github.com/GrapeJuicer/optarg/wiki/Home-(ja))．
 
+## What is optarg ?
+
+optarg is a library that analyzes arguments of main function.
+It is easy to detect options.
+
+Note: This library needs `getopt.h` header.
+
 ## License
 
 See [LICENSE](https://github.com/GrapeJuicer/optarg/blob/main/LICENSE).
